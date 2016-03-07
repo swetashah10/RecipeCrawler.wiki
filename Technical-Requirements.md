@@ -1,0 +1,1 @@
+1. To parse a web page, [jsoup](http://jsoup.org/) can be used. Marking it here for future reference.
